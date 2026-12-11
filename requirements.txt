@@ -1,0 +1,5 @@
+# Week 3: Sales Data Analysis
+# Developers Arena Python Internship
+#
+# Core data analysis dependency:
+pandas>=2.0.0
